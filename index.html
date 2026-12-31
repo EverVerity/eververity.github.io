@@ -4,79 +4,75 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Raphaellsama · EverVerity</title>
-<meta name="theme-color" content="#be202a">
+<meta name="theme-color" content="#080808">
 <meta name="description" content="@EverVerity on GitHub">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://eververity.github.io/">
 <meta property="og:title" content="Raphaellsama">
 <meta property="og:description" content="@EverVerity on GitHub">
-<meta property="og:image" content="https://eververity.github.io/rainfall.jpg">
+<meta property="og:image" content="https://eververity.github.io/midnight.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Raphaellsama — a red scarf above rain-swept rooftops.">
+<meta property="og:image:alt" content="Raphaellsama — a moonlit city in black and white.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://eververity.github.io/rainfall.jpg">
-<link rel="preload" href="rain.webp" as="image">
+<meta name="twitter:image" content="https://eververity.github.io/midnight.jpg">
+<link rel="preload" href="midnight.webp" as="image">
 <link rel="preload" href="serif.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="icon" href="seal.svg">
 <noscript><meta http-equiv="refresh" content="3;url=https://github.com/EverVerity"></noscript>
 <style>
 @font-face{font-family:Ink;src:url(serif.ttf);font-style:italic;font-weight:300 700;font-display:swap}
 *{box-sizing:border-box}
-body{margin:0;background:#110f0d;color:#211914;overflow:hidden}
-main{height:100vh;height:100svh;position:relative;isolation:isolate;overflow:hidden;background:#ffefdc;animation:unfold .8s cubic-bezier(.16,.8,.25,1) both}
-@keyframes unfold{from{clip-path:polygon(0 39%,100% 21%,100% 22%,0 40%)}to{clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}}
-.scene,canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.scene{object-fit:cover;object-position:62% 35%;z-index:-2}
+body{margin:0;overflow:hidden;color:white;background:#050505}
+main{position:relative;height:100vh;height:100svh;overflow:hidden;isolation:isolate}
+.scene,canvas,.shade{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.scene{object-fit:cover;object-position:70% 38%;z-index:-3}
+.shade{background:linear-gradient(90deg,#0006,transparent 55%),linear-gradient(transparent 75%,#000a);z-index:-2}
 canvas{z-index:-1}
-section{position:absolute;top:37%;left:5vw;transform:translateY(-50%)}
-h1{margin:0;font:italic 600 7.4vw/1.25 Ink,Georgia,serif;letter-spacing:-.055em;animation:write 1s .48s both}
-@keyframes write{from{clip-path:polygon(0 0,0 0,-20% 100%,0 100%)}to{clip-path:polygon(0 0,120% 0,100% 100%,0 100%)}}
-p{display:flex;align-items:center;gap:1.1vw;margin:1vw 0 0 .7vw;font:600 1.1vw monospace;letter-spacing:.22em;text-transform:uppercase;animation:stamp .42s 1.25s both}
-p img{width:2.65vw;transform:rotate(-6deg)}
-p:before{content:"";width:4vw;height:1px;background:currentColor;order:1}
-span{order:2}
-@keyframes stamp{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:none}}
-a{position:absolute;bottom:clamp(22px,5vh,60px);right:4vw;font:600 12px monospace;letter-spacing:.1em;color:#fff2db;text-decoration:none;padding:14px 19px;background:#17130ff2;border:1px solid #fff4de66}
-a:after{content:"";position:absolute;bottom:0;left:0;height:3px;background:#f03a18;width:100%;transform-origin:left;animation:line 3.5s linear both}
-a:hover,a:focus-visible{background:#9c2313}
-@keyframes line{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-@media(max-aspect-ratio: 7/5){
-.scene{object-position:75% 30%}
-section{top:auto;bottom:16%;transform:none;color:#fff1d9;left:7vw}
-main:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 40%,#110d0aec 80%,#110d0a)}
-h1{font-size:min(14vw,15vh)}p{font-size:clamp(11px,2.6vw,16px);gap:14px}p img{width:30px}
-a{bottom:4%;right:7vw}
+section{position:absolute;left:5vw;top:41%;transform:translateY(-50%);text-shadow:0 2px 16px #0009}
+h1{margin:0;font:italic 600 7.7vw/1.25 Ink,Georgia,serif;letter-spacing:-.052em}
+p{display:flex;align-items:center;gap:1.2vw;margin:1vw 0 0 .7vw;font:500 1vw monospace;letter-spacing:.26em;text-transform:uppercase}
+p:before,p:after{content:"";width:3.6em;height:1px;background:currentColor}
+nav{position:absolute;bottom:max(5vh,env(safe-area-inset-bottom));left:5vw;right:5vw;display:flex;justify-content:space-between;align-items:center;gap:20px}
+a,button{color:white;text-decoration:none;font:600 12px monospace;letter-spacing:.05em;padding:12px 15px;cursor:pointer;display:flex;align-items:center;gap:11px;background:#090909c9;border:1px solid #ffffff66}
+button{color:#111;background:#fff;border-color:white}
+a:hover,button:hover{outline:1px solid white;outline-offset:4px}
+svg{width:19px;height:19px}
+meter{display:none}
+.track{position:absolute;inset:auto 0 0;height:3px;background:#fff;transform-origin:left}
+@media(max-aspect-ratio:7/5){
+ .scene{object-position:86% 35%}
+ .shade{background:linear-gradient(transparent 38%,#000e 85%)}
+ section{left:7vw;top:auto;bottom:20%;transform:none}
+ h1{font-size:min(15vw,15vh)}p{font-size:clamp(11px,2.5vw,15px);gap:14px;margin-top:3vw}
+ nav{gap:8px}a,button{font-size:11px;padding:11px;letter-spacing:0}
 }
-@media(prefers-reduced-motion:reduce){main,h1,p,a:after{animation:none}}
+
+#cut{position:absolute;inset:0;background:#070707;z-index:1;pointer-events:none;overflow:hidden}
+#cut img{width:100%;height:100%;object-fit:cover;object-position:68% 38%;filter:grayscale(1) brightness(1.82) contrast(1.12)}
+#cut:after{content:"";position:absolute;inset:0;background:radial-gradient(#1115 .75px,transparent 1px) 0 0 / 3px 3px;mix-blend-mode:multiply}
+#cut:before{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(90deg,#0005,transparent 42%);box-shadow:inset 0 0 10vw #0006}
+nav,.track{z-index:3}
+#fx{z-index:2;mix-blend-mode:screen}
+#cut, #fx{display:none}
+.motion #cut,.motion #fx{display:block}
+.motion section{opacity:0}
+.motion section.show{opacity:1}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;background:#050505;opacity:var(--fade,0);z-index:4}
+@media(max-aspect-ratio:7/5){#cut img{object-position:66% 40%}}
+@media(max-width:365px){nav{left:3vw;right:3vw}button,a{font-size:10px;padding:10px 8px}}
 </style></head>
 <body>
 <main>
-<img class="scene" src="rain.webp" alt="">
-<canvas aria-hidden="true"></canvas>
-<section><h1>Raphaellsama</h1><p><img src="seal.svg" alt=""><span>@EverVerity</span></p></section>
-<a href="https://github.com/EverVerity">Skip to GitHub ↗</a>
+<img class="scene" src="midnight.webp" alt="Makima above the Tokyo skyline in the rain">
+<div class="shade"></div>
+<section><h1>Raphaellsama</h1><p>@EverVerity</p></section>
+<div id="cut"><img src="glance.webp" alt=""></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<nav>
+<button style="display:none" type="button" aria-pressed="false" hidden><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M3 10v4m4-9v14m5-17v20m5-15v10m4-7v4"/></svg><span>Play with sound</span></button>
+<a href="https://github.com/EverVerity">Skip to GitHub ↗</a></nav>
+<div class="track"></div>
+<audio preload="auto" src="storm.mp3"></audio>
 </main>
-<script>
-const link=document.querySelector('a'),go=()=>location.replace(link.href);
-const quiet=matchMedia('(prefers-reduced-motion: reduce)').matches;
-setTimeout(go,quiet?450:3500);
-link.onclick=e=>{if(!e.ctrlKey&&!e.metaKey&&!e.shiftKey){e.preventDefault();go()}};
-if(!quiet){
- const c=document.querySelector('canvas'),ctx=c.getContext('2d');
- function size(){c.width=innerWidth;c.height=innerHeight}
- size();addEventListener('resize',size);
- const drops=Array.from({length:Math.min(260,innerWidth/5)},()=>[Math.random(),Math.random(),.35+Math.random()*.8]);
- function rain(t){
-  ctx.clearRect(0,0,c.width,c.height);
-  for(const [u,v,d] of drops){
-   const y=(v*c.height+t*d*.85)%(c.height+80)-40;
-   const x=(u*(c.width+c.height*.32)-y*.32);
-   ctx.strokeStyle=x<c.width*.45?'rgba(53,31,20,.14)':'rgba(255,246,222,.42)';
-   ctx.lineWidth=d;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x-d*9,y+d*28);ctx.stroke();
-  }
-  requestAnimationFrame(rain)
- }
- requestAnimationFrame(rain)
-}
-</script></body></html>
+<script src="film.js?v=1"></script></body></html>
