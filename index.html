@@ -5,82 +5,78 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Raphaellsama · EverVerity</title>
 <meta name="theme-color" content="#be202a">
-<meta name="description" content="Creator of KAMI and AtlasAC. Minecraft anti-cheat engineering and digital forensics.">
+<meta name="description" content="@EverVerity on GitHub">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://eververity.github.io/">
 <meta property="og:title" content="Raphaellsama">
-<meta property="og:description" content="Creator of KAMI &amp; AtlasAC · Anti-Cheat Engineering &amp; Digital Forensics">
-<meta property="og:image" content="https://eververity.github.io/cover.png">
+<meta property="og:description" content="@EverVerity on GitHub">
+<meta property="og:image" content="https://eververity.github.io/rainfall.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Raphaellsama, creator of KAMI and AtlasAC. Three black-and-white panels at a Tokyo railway crossing.">
+<meta property="og:image:alt" content="Raphaellsama — a red scarf above rain-swept rooftops.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://eververity.github.io/cover.png">
-<link rel="preload" href="panels.webp" as="image">
-<link rel="preload" href="Anton.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="icon" href="moon.svg">
+<meta name="twitter:image" content="https://eververity.github.io/rainfall.jpg">
+<link rel="preload" href="rain.webp" as="image">
+<link rel="preload" href="serif.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="icon" href="seal.svg">
 <noscript><meta http-equiv="refresh" content="3;url=https://github.com/EverVerity"></noscript>
 <style>
-@font-face{font-family:Anton;src:url(Anton.ttf)}
+@font-face{font-family:Ink;src:url(serif.ttf);font-style:italic;font-weight:300 700;font-display:swap}
 *{box-sizing:border-box}
-body{margin:0;background:#0e0e10 radial-gradient(#242426 .7px,transparent 1px) 0 0/5px 5px;color:#101012;display:grid;place-items:center;min-height:100vh;min-height:100svh;font:700 14px monospace}
-main{width:min(91vw,1100px,144svh);margin:26px auto;container-type:inline-size}
-article{background:#f7f6ef;padding:2.5cqw;position:relative;box-shadow:0 20px 65px #0008}
-header,footer,.title{display:flex;align-items:center;justify-content:space-between}
-header{height:4cqw;margin-bottom:1.5cqw;font-size:1.35cqw;letter-spacing:.1em;text-transform:uppercase}
-header b{background:#111;color:#fff;font:2.4cqw/1.5 Anton,sans-serif;padding:0 1.4cqw;transform:skew(-10deg)}
-header i{flex:1;margin:0 1.5cqw;height:.45cqw;background:linear-gradient(90deg,#bc1825 0 7%,#121212 7%)}
-.art{position:relative;overflow:hidden;background:#101012;aspect-ratio:3}
-.art img{width:100%;height:100%;display:block;object-fit:cover}
-.shutter{position:absolute;inset:0 auto 0 0;width:33.4%;background:#101012;animation:cut .48s .05s cubic-bezier(.65,0,.16,1) both}
-.shutter:nth-of-type(2){left:33.3%;width:26.4%;animation-delay:.36s}
-.shutter:nth-of-type(3){left:59.5%;width:40.5%;animation-delay:.69s}
-@keyframes cut{from{clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}to{clip-path:polygon(0 0,0 0,0 100%,0 100%)}}
-.title{padding:2cqw .6cqw 0;animation:ink .48s .92s both}
-@keyframes ink{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-h1{margin:0;font:9.1cqw/1.05 Anton,Impact,sans-serif;text-transform:uppercase;transform:skew(-8deg);letter-spacing:-.025em}
-h1 img{height:6.6cqw;margin-left:1.3cqw;transform:skew(8deg)}
-aside{text-align:right;font-size:1.35cqw;letter-spacing:.13em}
-aside strong{display:block;font:3.6cqw/1.2 Anton,sans-serif;letter-spacing:0}
-footer{margin-top:22px;color:#ecebe4;gap:20px;font-size:13px}
-footer span{color:#b5b4b3}
-a{color:inherit;text-decoration:none;padding:10px 0;white-space:nowrap}
-a:hover,a:focus-visible{color:#ff6262}
-progress{appearance:none;border:0;height:3px;flex:1;min-width:10px;background:#454545;accent-color:#dd3038}
-progress::-webkit-progress-bar{background:#454545}
-progress::-webkit-progress-value{background:#dd3038}progress::-moz-progress-bar{background:#dd3038}
-@media(max-width:650px) and (orientation:portrait){
-article{padding:3.5cqw}header{height:7cqw;font-size:2.8cqw;margin-bottom:3cqw}header b{font-size:4cqw}
-.art{aspect-ratio:1.13;display:grid;grid-template-columns:55% 45%;grid-template-rows:50% 50%;gap:2px}
-.art img{display:none}.shutter{position:relative!important;inset:auto!important;width:auto!important;background:url(panels.webp) no-repeat;background-size:auto 100%;animation-name:open}
-.shutter:first-of-type{background-size:310% auto;background-position:0% 44%}
-.shutter:nth-of-type(2){background-size:405% auto;background-position:45% 50%}
-.shutter:nth-of-type(3){grid-column:1/3;background-position:right 17%;background-size:254% auto}
-.title{display:block;padding:4cqw 1cqw 0}h1{font-size:13.3cqw}h1 img{height:10cqw}
-aside{display:flex;align-items:center;justify-content:space-between;font-size:3cqw;margin-top:3cqw}aside strong{font-size:5cqw}
-footer{gap:10px;font-size:11px;margin-top:10px}
+body{margin:0;background:#110f0d;color:#211914;overflow:hidden}
+main{height:100vh;height:100svh;position:relative;isolation:isolate;overflow:hidden;background:#ffefdc;animation:unfold .8s cubic-bezier(.16,.8,.25,1) both}
+@keyframes unfold{from{clip-path:polygon(0 39%,100% 21%,100% 22%,0 40%)}to{clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}}
+.scene,canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.scene{object-fit:cover;object-position:62% 35%;z-index:-2}
+canvas{z-index:-1}
+section{position:absolute;top:37%;left:5vw;transform:translateY(-50%)}
+h1{margin:0;font:italic 600 7.4vw/1.25 Ink,Georgia,serif;letter-spacing:-.055em;animation:write 1s .48s both}
+@keyframes write{from{clip-path:polygon(0 0,0 0,-20% 100%,0 100%)}to{clip-path:polygon(0 0,120% 0,100% 100%,0 100%)}}
+p{display:flex;align-items:center;gap:1.1vw;margin:1vw 0 0 .7vw;font:600 1.1vw monospace;letter-spacing:.22em;text-transform:uppercase;animation:stamp .42s 1.25s both}
+p img{width:2.65vw;transform:rotate(-6deg)}
+p:before{content:"";width:4vw;height:1px;background:currentColor;order:1}
+span{order:2}
+@keyframes stamp{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:none}}
+a{position:absolute;bottom:clamp(22px,5vh,60px);right:4vw;font:600 12px monospace;letter-spacing:.1em;color:#fff2db;text-decoration:none;padding:14px 19px;background:#17130ff2;border:1px solid #fff4de66}
+a:after{content:"";position:absolute;bottom:0;left:0;height:3px;background:#f03a18;width:100%;transform-origin:left;animation:line 3.5s linear both}
+a:hover,a:focus-visible{background:#9c2313}
+@keyframes line{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media(max-aspect-ratio: 7/5){
+.scene{object-position:75% 30%}
+section{top:auto;bottom:16%;transform:none;color:#fff1d9;left:7vw}
+main:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 40%,#110d0aec 80%,#110d0a)}
+h1{font-size:min(14vw,15vh)}p{font-size:clamp(11px,2.6vw,16px);gap:14px}p img{width:30px}
+a{bottom:4%;right:7vw}
 }
-@keyframes open{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
-@media(prefers-reduced-motion:reduce){.title,.shutter{animation:none}.art img:not([hidden]){opacity:1}.shutter{background-color:transparent}}
-</style>
-</head>
+@media(prefers-reduced-motion:reduce){main,h1,p,a:after{animation:none}}
+</style></head>
 <body>
 <main>
-<article>
-<header><b>E.V.</b><i></i>@EverVerity</header>
-<div class="art"><img src="panels.webp" alt="A quiet railway platform in three manga panels"><div class="shutter"></div><div class="shutter"></div><div class="shutter"></div></div>
-<div class="title"><h1>Raphaellsama<img src="moon.svg" alt=""></h1><aside>CREATOR OF<strong>KAMI &amp; AtlasAC</strong></aside></div>
-</article>
-<footer><span>Opening GitHub</span><progress value="0" max="1" aria-label="Time to redirect"></progress><a href="https://github.com/EverVerity">Skip intro ↗</a></footer>
+<img class="scene" src="rain.webp" alt="">
+<canvas aria-hidden="true"></canvas>
+<section><h1>Raphaellsama</h1><p><img src="seal.svg" alt=""><span>@EverVerity</span></p></section>
+<a href="https://github.com/EverVerity">Skip to GitHub ↗</a>
 </main>
 <script>
-const link=document.querySelector('a'),bar=document.querySelector('progress');
-const go=()=>location.replace(link.href);
+const link=document.querySelector('a'),go=()=>location.replace(link.href);
+const quiet=matchMedia('(prefers-reduced-motion: reduce)').matches;
+setTimeout(go,quiet?450:3500);
 link.onclick=e=>{if(!e.ctrlKey&&!e.metaKey&&!e.shiftKey){e.preventDefault();go()}};
-const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const start=performance.now(),duration=reduced?450:3200;
-function frame(t){bar.value=Math.min(1,(t-start)/duration);if(bar.value<1)requestAnimationFrame(frame)}
-if(!reduced)requestAnimationFrame(frame);
-setTimeout(go,duration);
-</script>
-</body></html>
+if(!quiet){
+ const c=document.querySelector('canvas'),ctx=c.getContext('2d');
+ function size(){c.width=innerWidth;c.height=innerHeight}
+ size();addEventListener('resize',size);
+ const drops=Array.from({length:Math.min(260,innerWidth/5)},()=>[Math.random(),Math.random(),.35+Math.random()*.8]);
+ function rain(t){
+  ctx.clearRect(0,0,c.width,c.height);
+  for(const [u,v,d] of drops){
+   const y=(v*c.height+t*d*.85)%(c.height+80)-40;
+   const x=(u*(c.width+c.height*.32)-y*.32);
+   ctx.strokeStyle=x<c.width*.45?'rgba(53,31,20,.14)':'rgba(255,246,222,.42)';
+   ctx.lineWidth=d;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x-d*9,y+d*28);ctx.stroke();
+  }
+  requestAnimationFrame(rain)
+ }
+ requestAnimationFrame(rain)
+}
+</script></body></html>
