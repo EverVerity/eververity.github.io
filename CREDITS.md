@@ -1,7 +1,7 @@
-## Field recording
+# Raphaellsama · Noir
 
-[Rain and thunder](https://commons.wikimedia.org/wiki/File:Rain_and_thunder.ogg), recorded by Caesar in Sundbyberg, Stockholm, Sweden, 27 August 2006. Released into the public domain. The opening uses a 6.8-second excerpt with a low-frequency cut, volume adjustment and fades.
-
-## Type
+A monochrome portfolio film featuring KAMI, AtlasAC and AtlasAC Mobile.
+The soundtrack comes from the supplied “Marvel Opening Theme” recording.
+Music and character rights belong to their respective owners.
 
 Cormorant Garamond by the Cormorant Project Authors, licensed under the SIL Open Font License. See OFL.txt.

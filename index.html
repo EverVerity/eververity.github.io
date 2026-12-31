@@ -16,63 +16,51 @@
 <meta property="og:image:alt" content="Raphaellsama — a moonlit city in black and white.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://eververity.github.io/midnight.jpg">
-<link rel="preload" href="midnight.webp" as="image">
 <link rel="preload" href="serif.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="icon" href="seal.svg">
 <noscript><meta http-equiv="refresh" content="3;url=https://github.com/EverVerity"></noscript>
 <style>
 @font-face{font-family:Ink;src:url(serif.ttf);font-style:italic;font-weight:300 700;font-display:swap}
 *{box-sizing:border-box}
-body{margin:0;overflow:hidden;color:white;background:#050505}
-main{position:relative;height:100vh;height:100svh;overflow:hidden;isolation:isolate}
-.scene,canvas,.shade{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.scene{object-fit:cover;object-position:70% 38%;z-index:-3}
-.shade{background:linear-gradient(90deg,#0006,transparent 55%),linear-gradient(transparent 75%,#000a);z-index:-2}
-canvas{z-index:-1}
-section{position:absolute;left:5vw;top:41%;transform:translateY(-50%);text-shadow:0 2px 16px #0009}
-h1{margin:0;font:italic 600 7.7vw/1.25 Ink,Georgia,serif;letter-spacing:-.052em}
-p{display:flex;align-items:center;gap:1.2vw;margin:1vw 0 0 .7vw;font:500 1vw monospace;letter-spacing:.26em;text-transform:uppercase}
-p:before,p:after{content:"";width:3.6em;height:1px;background:currentColor}
-nav{position:absolute;bottom:max(5vh,env(safe-area-inset-bottom));left:5vw;right:5vw;display:flex;justify-content:space-between;align-items:center;gap:20px}
-a,button{color:white;text-decoration:none;font:600 12px monospace;letter-spacing:.05em;padding:12px 15px;cursor:pointer;display:flex;align-items:center;gap:11px;background:#090909c9;border:1px solid #ffffff66}
-button{color:#111;background:#fff;border-color:white}
-a:hover,button:hover{outline:1px solid white;outline-offset:4px}
-svg{width:19px;height:19px}
-meter{display:none}
-.track{position:absolute;inset:auto 0 0;height:3px;background:#fff;transform-origin:left}
-@media(max-aspect-ratio:7/5){
- .scene{object-position:86% 35%}
- .shade{background:linear-gradient(transparent 38%,#000e 85%)}
- section{left:7vw;top:auto;bottom:20%;transform:none}
- h1{font-size:min(15vw,15vh)}p{font-size:clamp(11px,2.5vw,15px);gap:14px;margin-top:3vw}
- nav{gap:8px}a,button{font-size:11px;padding:11px;letter-spacing:0}
+body{margin:0;background:#080808;color:#fafafa;min-height:100vh;min-height:100svh;display:grid;place-items:center;font:500 12px/1.3 monospace}
+main{width:min(100%,calc((100svh - 132px)*2.353));position:relative}
+header,footer{padding:0 3vw;display:flex;justify-content:space-between;align-items:center}
+header{height:62px}
+header img{width:36px;height:36px}
+header span{letter-spacing:.24em;text-transform:uppercase;color:#ccc}
+figure{margin:0;position:relative;background:#111;aspect-ratio:40/17;overflow:hidden}
+video{width:100%;height:100%;display:block;object-fit:contain}
+footer{height:68px;gap:2vw}
+button,a{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 0;min-height:44px;color:inherit;font:inherit;cursor:pointer;text-decoration:none;border:0;background:none;white-space:nowrap}
+button:hover,a:hover{color:#bbb}
+button svg{height:20px;width:20px}
+.track{height:2px;flex:1;background:#393939}
+#played{background:#eee;height:100%;transform:scaleX(0);transform-origin:left}
+time{color:#bbb;font-variant-numeric:tabular-nums}
+h1{display:none}
+[hidden]{display:none}
+@media(max-aspect-ratio:1/1){
+ body{background:linear-gradient(#08080855,#080808 52%),url(midnight.webp) 82% top/auto 58svh no-repeat #080808}
+ main{width:100%;align-self:end;padding-bottom:6svh}
+ header{height:auto;padding:4vw;align-items:flex-start;flex-direction:column;gap:6px}
+ header img{display:none}
+ h1{display:block;font:italic 600 12vw/1.1 Ink,serif;letter-spacing:-.05em;margin:0}
+ header span{font-size:10px}
+ footer{padding:0 4vw;gap:4vw;font-size:11px}time{display:none}
 }
-
-#cut{position:absolute;inset:0;background:#070707;z-index:1;pointer-events:none;overflow:hidden}
-#cut img{width:100%;height:100%;object-fit:cover;object-position:68% 38%;filter:grayscale(1) brightness(1.82) contrast(1.12)}
-#cut:after{content:"";position:absolute;inset:0;background:radial-gradient(#1115 .75px,transparent 1px) 0 0 / 3px 3px;mix-blend-mode:multiply}
-#cut:before{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(90deg,#0005,transparent 42%);box-shadow:inset 0 0 10vw #0006}
-nav,.track{z-index:3}
-#fx{z-index:2;mix-blend-mode:screen}
-#cut, #fx{display:none}
-.motion #cut,.motion #fx{display:block}
-.motion section{opacity:0}
-.motion section.show{opacity:1}
-body:after{content:"";position:fixed;inset:0;pointer-events:none;background:#050505;opacity:var(--fade,0);z-index:4}
-@media(max-aspect-ratio:7/5){#cut img{object-position:66% 40%}}
-@media(max-width:365px){nav{left:3vw;right:3vw}button,a{font-size:10px;padding:10px 8px}}
+@media(max-height:500px) and (orientation:landscape){
+ main{width:min(100%,calc((100svh - 48px)*2.353))}header{display:none}footer{height:48px}
+}
 </style></head>
 <body>
 <main>
-<img class="scene" src="midnight.webp" alt="Makima above the Tokyo skyline in the rain">
-<div class="shade"></div>
-<section><h1>Raphaellsama</h1><p>@EverVerity</p></section>
-<div id="cut"><img src="glance.webp" alt=""></div>
-<canvas id="fx" aria-hidden="true"></canvas>
-<nav>
-<button style="display:none" type="button" aria-pressed="false" hidden><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M3 10v4m4-9v14m5-17v20m5-15v10m4-7v4"/></svg><span>Play with sound</span></button>
-<a href="https://github.com/EverVerity">Skip to GitHub ↗</a></nav>
-<div class="track"></div>
-<audio preload="auto" src="storm.mp3"></audio>
+<header><img src="seal.svg" alt=""><h1>Raphaellsama</h1><span>@EverVerity</span></header>
+<figure><video muted playsinline preload="auto" poster="midnight.jpg" src="noir.mp4" aria-label="Raphaellsama — a black and white opening featuring KAMI, AtlasAC and AtlasAC Mobile"></video></figure>
+<footer>
+<button type="button" aria-pressed="false"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"><path d="M3 10v4m4-9v14m5-17v20m5-15v10m4-7v4"/></svg><span>Play with sound</span></button>
+<div class="track"><div id="played"></div></div>
+<time>00:00 / 00:38</time>
+<a href="https://github.com/EverVerity">Skip to GitHub ↗</a>
+</footer>
 </main>
-<script src="film.js?v=1"></script></body></html>
+<script src="film.js?v=noir"></script></body></html>
